@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 下载与授权 / Downloads and licensing
+    url: https://sunnyscribe.com/zh/pricing/
+    about: 从官网下载当前安装包并查看授权说明。 / Download installers and review licensing on the website.
+  - name: 使用帮助 / Help center
+    url: https://sunnyscribe.com/zh/help/
+    about: 查看操作与激活说明。 / Find usage and activation guidance.
+  - name: 私密支持 / Private support
+    url: mailto:support@sunnyscribe.com
+    about: 购买与授权问题请发邮件，不要公开个人资料。 / Email purchase or licensing questions without posting personal details publicly.

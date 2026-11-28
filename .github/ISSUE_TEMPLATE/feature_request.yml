@@ -1,0 +1,18 @@
+name: 功能建议 / Feature request
+description: 描述你希望改进的使用场景 / Suggest an improvement to your workflow.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: 使用场景 / Your workflow
+      description: 你想完成什么？目前遇到了什么不便？ / What are you trying to do, and what is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望的改进 / Suggested improvement
+      description: 描述你希望软件如何帮助你。 / Describe how you would like SunnyScribe to help.
+    validations:
+      required: true

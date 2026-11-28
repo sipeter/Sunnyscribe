@@ -1,0 +1,47 @@
+name: 问题反馈 / Bug report
+description: 报告使用中遇到的问题 / Report a problem with SunnyScribe.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿提交许可证、兑换码、API 密钥或私人录音。购买与激活问题请发邮件至 support@sunnyscribe.com。
+        Do not post licenses, redemption codes, API keys or private recordings. For purchase or activation support, email support@sunnyscribe.com.
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本 / App version
+      placeholder: "例如 / e.g. 2.2.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 安装版本 / Edition
+      options:
+        - CPU
+        - GPU
+        - 不确定 / Not sure
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows 与硬件 / Windows and hardware
+      description: Windows 版本；转写或性能问题请补充处理器、内存和显卡型号。 / Windows version; include CPU, RAM and GPU for transcription or performance issues.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 描述从哪个页面开始、进行了什么操作。 / Describe where you started and what you did.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果 / Expected and actual behavior
+      description: 如有报错，请粘贴不含个人信息的错误提示。 / Include the error message with personal information removed.
+    validations:
+      required: true
